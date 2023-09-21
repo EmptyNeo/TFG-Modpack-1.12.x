@@ -37,3 +37,9 @@ opframe_cache/
 config/gregtech/terminal/
 visualores/
 .curseclient
+XaeroWaypoints/
+XaeroWorldMap/
+XaeroWaypoints_*
+config/splash.properties
+config/bogosorter/config.json
+config/bogosorter/orePrefix.json
